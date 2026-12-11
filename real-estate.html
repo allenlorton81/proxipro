@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ProxiPro helps real estate agents stay connected to clients, build shareable professional networks, and generate referrals long after closing.">
+  <title>Real Estate Agents — ProxiPro</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .ind-section { padding: 104px 0; }
+    .ind-section-alt { padding: 104px 0; background: #f5f8fa; }
+    .ind-section-dark { padding: 104px 0; background: var(--navy-deep); color: #fff; }
+    .ind-section-dark .eyebrow { color: #9dc7e4; }
+    .ind-section-dark .lead { color: rgba(255,255,255,.78); }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+      margin-top: 54px;
+    }
+
+    .pain-list { display: grid; gap: 14px; }
+
+    .pain-item {
+      padding: 22px 26px;
+      border-left: 3px solid var(--orange);
+      border-radius: 0 12px 12px 0;
+      background: #fff;
+      border-top: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .pain-item strong { display: block; color: var(--navy); margin-bottom: 4px; }
+    .pain-item p { color: var(--muted); font-size: .97rem; }
+
+    .value-stack { display: grid; gap: 22px; }
+
+    .value-row {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+
+    .value-check {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--blue-soft);
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: .85rem;
+      margin-top: 2px;
+    }
+
+    .value-row strong { display: block; color: var(--navy); margin-bottom: 4px; }
+    .value-row p { color: var(--muted); font-size: .97rem; }
+
+    .feature-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 50px;
+    }
+
+    .feat {
+      padding: 28px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius-lg);
+      background: rgba(255,255,255,.07);
+    }
+
+    .feat h3 { font-size: 1.1rem; margin-bottom: 10px; }
+    .feat p { color: rgba(255,255,255,.68); font-size: .96rem; }
+
+    .cta-section {
+      padding: 110px 0;
+      text-align: center;
+      background: radial-gradient(circle at top left, rgba(73,149,205,.18), transparent 36%), #fff;
+    }
+
+    @media (max-width: 940px) {
+      .feature-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 640px) {
+      .ind-section, .ind-section-alt, .ind-section-dark { padding: 64px 0; }
+      .two-col { grid-template-columns: 1fr; gap: 36px; }
+      .feature-strip { grid-template-columns: 1fr; }
+      .cta-section { padding: 72px 0; }
+    }
+
+    /* ── Hero photograph ── */
+    .page-hero { position: relative; overflow: hidden; }
+    .page-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: image-set(url('assets/hero-real-estate-2.webp') type('image/webp'),
+                                  url('assets/hero-real-estate-2.jpg') type('image/jpeg'));
+      background-image: url('assets/hero-real-estate-2.jpg');
+      background-image: -webkit-image-set(url('assets/hero-real-estate-2.webp') type('image/webp'),
+                                          url('assets/hero-real-estate-2.jpg') type('image/jpeg'));
+      background-size: cover;
+      background-position: center 52%;
+      opacity: .46;
+    }
+    .page-hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg,
+        rgba(6,55,95,.92) 0%,
+        rgba(6,55,95,.74) 42%,
+        rgba(6,55,95,.40) 70%,
+        rgba(6,55,95,.18) 100%);
+    }
+    .page-hero > .container { position: relative; z-index: 2; }
+    @media (max-width: 760px) {
+      .page-hero::before { background-position: 62% center; opacity: .26; }
+      .page-hero::after { background: rgba(6,55,95,.88); }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/"><picture><source srcset="/assets/proxipro-lockup.webp" type="image/webp"><img class="nav-lockup" src="/assets/proxipro-lockup.png" alt="ProxiPro. Built on relationships. Powered by trust." width="1000" height="222" fetchpriority="high" decoding="async"></picture></a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li class="nav-item">
+        <a href="/professionals" class="active">For Professionals
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <ul class="nav-dropdown">
+          <li><a href="/professionals">All Professionals</a></li>
+          <li><a href="/real-estate">Real Estate Agents</a></li>
+          <li><a href="/lending">Lenders</a></li>
+          <li><a href="/insurance">Insurance Agents</a></li>
+          <li><a href="/service-providers">Service Providers</a></li>
+        </ul>
+      </li>
+      <li><a href="/homeowners">For Homeowners</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/support">Support</a></li>
+    </ul>
+    <a class="button button-primary nav-cta" href="https://app.proxipro.com/Maps">Get Started</a>
+    <button class="nav-toggle" aria-label="Open navigation menu" onclick="toggleNav()">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="/">Home</a>
+    <span class="mobile-section">For Professionals</span>
+    <a href="/professionals">All Professionals</a>
+    <a href="/real-estate">Real Estate Agents</a>
+    <a href="/lending">Lenders</a>
+    <a href="/insurance">Insurance Agents</a>
+    <a href="/service-providers">Service Providers</a>
+    <span class="mobile-section">For Homeowners</span>
+    <a href="/homeowners">For Homeowners</a>
+    <a href="/about">About</a>
+    <a href="/support">Support</a>
+    <a class="button button-primary" href="https://app.proxipro.com/Maps">Get Started</a>
+  </div>
+</nav>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">For Real Estate Agents</p>
+      <h1>Closing the deal,<br><span>not the relationship.</span></h1>
+      <p class="lead">
+        You spend months earning a client's trust; don't let the relationship go quiet. ProxiPro keeps it alive, so when they're ready to buy again, need a contractor, or want to refer a friend, you're still the person they call.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://app.proxipro.com/Maps">Build Your ProxiPro Profile</a>
+        <a class="button button-outline" href="/professionals">All Professional Features</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-strip" style="background:linear-gradient(135deg,#f28a22 0%,#d97412 100%);">
+    <div class="container">
+      <p class="eyebrow" style="color:rgba(255,255,255,.65);text-align:center;">Why referrals matter</p>
+      <h2 style="color:#fff;text-align:center;margin-top:12px;">Referral business isn't just better business. It is the business.</h2>
+      <div class="stats-grid" style="margin-top:48px;">
+        <div class="stat-item">
+          <strong>82%</strong>
+          <span>of buyers say they would use their agent again, but most never hear from that agent after closing</span>
+        </div>
+        <div class="stat-item">
+          <strong>41%</strong>
+          <span>of buyers found their agent through a personal referral from a friend, neighbor, or family member</span>
+        </div>
+        <div class="stat-item">
+          <strong>4×</strong>
+          <span>more likely to close: referred clients convert at a significantly higher rate than cold leads</span>
+        </div>
+        <div class="stat-item">
+          <strong>68%</strong>
+          <span>of an average agent's business comes from repeat clients and referrals, not advertising</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ind-section-alt">
+    <div class="container">
+      <p class="eyebrow">The problem</p>
+      <h2 style="font-size:clamp(1.85rem,3.4vw,3.2rem);">You're not losing clients to better agents.<br>You're losing them to silence.</h2>
+      <div class="two-col">
+        <div class="pain-list">
+          <div class="pain-item">
+            <strong>The transaction ends and so does the contact</strong>
+            <p>Most agents have no structured way to stay connected to past clients between transactions. Out of sight, out of mind, and out of the referral conversation.</p>
+          </div>
+          <div class="pain-item">
+            <strong>Your network lives scattered across your phone and memory</strong>
+            <p>You know the best lender, the go-to inspector, the reliable roofer, but sharing that network with a client requires a text chain, memory, and luck.</p>
+          </div>
+          <div class="pain-item">
+            <strong>Lead platforms treat you like a stranger</strong>
+            <p>Paid lead sources pit you against other agents on price and speed with people who have no reason to pick you over anyone else. That's the wrong game.</p>
+          </div>
+          <div class="pain-item">
+            <strong>Referral relationships have no home</strong>
+            <p>The lenders and contractors who send you business, and the ones you send business to, have no organized way to strengthen those partnerships.</p>
+          </div>
+        </div>
+        <div class="value-stack">
+          <h3 style="color:var(--navy);margin-bottom:8px;">ProxiPro solves each of these.</h3>
+          <div class="value-row">
+            <div class="value-check">✓</div>
+            <div>
+              <strong>Stay connected beyond the transaction</strong>
+              <p>Clients retain access to your profile and professional network long after closing. You stay visible and useful without extra effort.</p>
+            </div>
+          </div>
+          <div class="value-row">
+            <div class="value-check">✓</div>
+            <div>
+              <strong>Share your full professional network in one place</strong>
+              <p>Add the lenders, inspectors, contractors, and service providers you trust. Clients can browse your recommendations whenever they need them.</p>
+            </div>
+          </div>
+          <div class="value-row">
+            <div class="value-check">✓</div>
+            <div>
+              <strong>Build referral partnerships that actually work both ways</strong>
+              <p>The professionals in your network see you, know you, and send business back. Relationships that used to be informal become mutual and visible.</p>
+            </div>
+          </div>
+          <div class="value-row">
+            <div class="value-check">✓</div>
+            <div>
+              <strong>Grow through trust, not lead spend</strong>
+              <p>Your next client is probably connected to someone you've already helped. ProxiPro helps that connection happen naturally.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ind-section-dark">
+    <div class="container">
+      <p class="eyebrow">How it works for real estate agents</p>
+      <h2>Your professional presence. Your trusted network. Always connected.</h2>
+      <div class="feature-strip">
+        <div class="feat">
+          <h3>Professional Profile</h3>
+          <p>Showcase your experience, specialties, and market. A profile that communicates your value to clients and referral partners alike.</p>
+        </div>
+        <div class="feat">
+          <h3>Trusted Professional Network</h3>
+          <p>Curate the lenders, inspectors, contractors, and service providers you recommend. Your clients find the right people through you, even when you're not in the room.</p>
+        </div>
+        <div class="feat">
+          <h3>Post-Closing Client Connections</h3>
+          <p>Clients stay connected to your profile and your network. When they need a roofer in year three, you're still the resource they turn to.</p>
+        </div>
+        <div class="feat">
+          <h3>Mutual Referral Relationships</h3>
+          <p>The lenders and contractors you recommend are visible in your network, and they can recommend you back. Referral relationships become structured and trackable.</p>
+        </div>
+        <div class="feat">
+          <h3>Network Discovery</h3>
+          <p>Homeowners browse professionals by category through the networks of people they already trust. Your name and your network are at the center of that discovery.</p>
+        </div>
+        <div class="feat">
+          <h3>Reputation that compounds</h3>
+          <p>Every good recommendation you make adds to your reputation with clients and partners. Every referral you receive reinforces it. The network gets more valuable the longer you're in it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <p class="eyebrow">Built for agents who grow through relationships</p>
+      <h2 style="max-width:980px;margin-inline:auto;text-wrap:balance;font-size:clamp(1.9rem,3.5vw,3.3rem);">Your clients should still be calling you years after closing.</h2>
+      <p class="lead" style="max-width:640px;margin:24px auto 0;">Set up your profile, build your professional network, and stay connected to the clients whose trust you've already earned.</p>
+      <div class="hero-actions" style="justify-content:center;margin-top:32px;">
+        <a class="button button-primary" href="https://app.proxipro.com/Maps">Get Started with ProxiPro</a>
+        <a class="button button-ghost" href="/professionals">All Professional Features</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <svg class="footer-logo-svg" viewBox="0 0 980 219.1" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ProxiPro" overflow="visible">
+      <path fill="#1e4e8d" d="M31.9,97.1c0,0,0-.1,0-.2l-.5-.9h0c-3.6-7-5.6-14.9-5.6-23.2,0-28,22.8-50.8,50.8-50.8s50.8,22.8,50.8,50.8-13.8,38.4-31.3,46.4l8.1,14.1c24-14,39-34.2,39-60.5S113.2,6.3,76.5,6.3,10,36.2,10,72.9s2.4,20.1,6.6,28.9c0,.1.5.9,1.1,2.1.1.3.3.5.4.8,1.8,3.4,4.5,8.7,4.7,8.9l55.3,96.2,5.5-10.3c1.8-3.3,1.7-7.3-.2-10.5"/>
+      <path fill="#1e4e8d" d="M81.1,92.9l7.6,13.4c14.1-4.9,23.9-18.2,23.9-34s-16.2-36.1-36.1-36.1-36.1,16.2-36.1,36.1,1.7,12.3,4.6,17.5h0s5.3,9.3,5.3,9.3l44.8,79.1,5.5-10.3c1.8-3.3,1.7-7.3-.2-10.5l-33.5-59-8.5-15.1s-.5-1-.5-1h0s0,0,0,0c-.2-.4-.5-.9-.7-1.3-1.2-2.6-1.8-5.5-1.8-8.6,0-11.6,9.5-21.1,21.1-21.1s21.1,9.5,21.1,21.1-6.8,18.7-16.5,20.6Z"/>
+      <text font-size="144.7" transform="translate(146.7 119.3)"><tspan fill="#3a699c" font-family="Montserrat,Arial,sans-serif" font-weight="500" x="0" y="0">PROXI</tspan><tspan fill="#1e4e8d" font-family="Montserrat,Arial,sans-serif" font-weight="700" x="473.5" y="0">PRO</tspan></text>
+    </svg>
+    <ul class="footer-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/professionals">Professionals</a></li>
+      <li><a href="/homeowners">Homeowners</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/support">Support</a></li>
+    </ul>
+    <small>© 2026 ProxiPro. Built on relationships. Powered by trust.</small>
+  </div>
+</footer>
+<script>function toggleNav(){document.getElementById('navMobile').classList.toggle('open');}</script>
+</body>
+</html>

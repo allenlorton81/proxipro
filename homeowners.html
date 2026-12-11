@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ProxiPro helps homeowners find trusted professionals through the people who already know and care for their home.">
+  <title>For Homeowners — ProxiPro</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .problem-section {
+      padding: 110px 0;
+      background: #f5f8fa;
+    }
+
+    .problem-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+      margin-top: 56px;
+    }
+
+    .problem-list { display: grid; gap: 14px; }
+
+    .problem-item {
+      padding: 24px 26px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #fff;
+    }
+
+    .problem-item strong {
+      display: block;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .problem-item p { color: var(--muted); font-size: 1rem; }
+
+    .solution-copy h3 {
+      font-size: clamp(1.6rem, 2.8vw, 2.4rem);
+      color: var(--navy);
+      margin-bottom: 18px;
+    }
+
+    .solution-copy p {
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 1.65;
+    }
+
+    .solution-copy p + p { margin-top: 16px; }
+
+    /* ── How it works ── */
+    .how-section { padding: 110px 0; }
+
+    .how-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 54px;
+    }
+
+    .how-step {
+      padding: 32px 26px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      background: #f8fbfd;
+    }
+
+    .how-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--blue-soft);
+      color: var(--navy);
+      font-weight: 900;
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .how-step h3 { color: var(--navy); font-size: 1.15rem; margin-bottom: 10px; }
+    .how-step p { color: var(--muted); font-size: .98rem; }
+
+    /* ── What to find ── */
+    .find-section {
+      padding: 104px 0;
+      background: var(--navy);
+      color: #fff;
+    }
+
+    .find-section .eyebrow { color: #9dc7e4; }
+
+    .find-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 50px;
+    }
+
+    .find-card {
+      padding: 26px 28px;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: var(--radius-lg);
+      background: rgba(255,255,255,.07);
+    }
+
+    .find-card strong {
+      display: block;
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+    }
+
+    .find-card p { color: rgba(255,255,255,.7); font-size: .95rem; }
+
+    /* ── Trust matters ── */
+    .trust-section {
+      padding: 108px 0;
+      background: #f5f8fa;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 70px;
+      align-items: center;
+      margin-top: 54px;
+    }
+
+    .trust-copy h2 { color: var(--navy); }
+
+    .trust-copy p {
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 1.1rem;
+      line-height: 1.65;
+    }
+
+    .trust-copy p + p { margin-top: 16px; }
+
+    .trust-points {
+      display: grid;
+      gap: 16px;
+    }
+
+    .trust-point {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #fff;
+    }
+
+    .trust-point-icon {
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--blue-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      font-size: 1.3rem;
+      font-weight: 900;
+    }
+
+    .trust-point strong { display: block; color: var(--navy); margin-bottom: 4px; }
+    .trust-point p { color: var(--muted); font-size: .97rem; }
+
+    @media (max-width: 940px) {
+      .how-steps { grid-template-columns: repeat(2, 1fr); }
+      .find-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 640px) {
+      .problem-section { padding: 64px 0; }
+      .problem-grid { grid-template-columns: 1fr; gap: 36px; }
+      .how-section { padding: 64px 0; }
+      .how-steps { grid-template-columns: 1fr; }
+      .find-section { padding: 64px 0; }
+      .find-grid { grid-template-columns: 1fr; }
+      .trust-section { padding: 64px 0; }
+      .trust-grid { grid-template-columns: 1fr; gap: 36px; }
+    }
+
+    /* ── Product shots ── */
+    .shots { padding: 108px 0; background: #fff; }
+    .shots .section-head { max-width: 780px; margin-bottom: 52px; }
+    .shots .section-head h2 {
+      margin-top: 12px;
+      color: var(--navy);
+      font-size: clamp(2rem, 3vw, 2.9rem);
+      line-height: 1.08;
+    }
+    .shots .section-head p {
+      margin-top: 18px; color: var(--muted);
+      font-size: 1.0625rem; line-height: 1.7; max-width: 60ch;
+    }
+    .shot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .shot {
+      display: flex; flex-direction: column;
+      background: #f8fbfd; border: 1px solid var(--line);
+      border-radius: 10px; overflow: hidden;
+      box-shadow: 0 14px 34px rgba(8,57,95,.09);
+    }
+    .shot picture { display: block; }
+    .shot img {
+      width: 100%; height: auto; display: block;
+      aspect-ratio: 3 / 2; object-fit: cover; object-position: center;
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+    }
+    .shot-cap { flex: 1; padding: 22px 26px 26px; }
+    .shot-cap strong { display: block; color: var(--navy); font-size: 1.05rem; margin-bottom: 6px; }
+    .shot-cap span { display: block; color: var(--muted); font-size: .97rem; line-height: 1.55; }
+    @media (max-width: 900px) {
+      .shots { padding: 64px 0; }
+      .shot-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap">
+</head>
+
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/"><picture><source srcset="/assets/proxipro-lockup.webp" type="image/webp"><img class="nav-lockup" src="/assets/proxipro-lockup.png" alt="ProxiPro. Built on relationships. Powered by trust." width="1000" height="222" fetchpriority="high" decoding="async"></picture></a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li class="nav-item">
+        <a href="/professionals">For Professionals
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <ul class="nav-dropdown">
+          <li><a href="/professionals">All Professionals</a></li>
+          <li><a href="/real-estate">Real Estate Agents</a></li>
+          <li><a href="/lending">Lenders</a></li>
+          <li><a href="/insurance">Insurance Agents</a></li>
+          <li><a href="/service-providers">Service Providers</a></li>
+        </ul>
+      </li>
+      <li><a href="/homeowners" class="active">For Homeowners</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/support">Support</a></li>
+    </ul>
+    <a class="button button-primary nav-cta" href="https://app.proxipro.com/Maps">Get Started</a>
+    <button class="nav-toggle" aria-label="Open navigation menu" onclick="toggleNav()">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="/">Home</a>
+    <span class="mobile-section">For Professionals</span>
+    <a href="/professionals">All Professionals</a>
+    <a href="/real-estate">Real Estate Agents</a>
+    <a href="/lending">Lenders</a>
+    <a href="/insurance">Insurance Agents</a>
+    <a href="/service-providers">Service Providers</a>
+    <span class="mobile-section">For Homeowners</span>
+    <a href="/homeowners">For Homeowners</a>
+    <a href="/about">About</a>
+    <a class="button button-primary" href="https://app.proxipro.com/Maps">Get Started</a>
+  </div>
+</nav>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">For Homeowners</p>
+      <h1>Stop guessing.<br><span>Find professionals through people you already trust.</span></h1>
+      <p class="lead">Stop sifting through strangers with reviews.<br>Hire professionals vetted by people you already trust.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://app.proxipro.com/Maps">Explore Your Network</a>
+        <a class="button button-outline" href="/about">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="problem-section">
+    <div class="container">
+      <p class="eyebrow">The problem with how most people find professionals</p>
+      <h2 style="font-size:clamp(1.7rem,2.7vw,2.45rem);">Stop searching strangers.<br>Find help from people who already know you and your home.</h2>
+      <div class="problem-grid">
+        <div class="problem-list">
+          <div class="problem-item">
+            <strong>Anonymous online reviews</strong>
+            <p>You don't know who wrote them, whether they're real, or whether that reviewer's standards match yours.</p>
+          </div>
+          <div class="problem-item">
+            <strong>Paid lead platforms</strong>
+            <p>The professionals showing up first paid to be there. Their ranking reflects their marketing budget, not their quality.</p>
+          </div>
+          <div class="problem-item">
+            <strong>Asking around in group chats</strong>
+            <p>You get 12 different opinions, no way to verify quality, and end up calling the person someone's cousin used once.</p>
+          </div>
+          <div class="problem-item">
+            <strong>Lost contacts from past transactions</strong>
+            <p>Your agent knew the best inspector. Your lender had a great insurance connection. Those relationships are buried somewhere in your inbox.</p>
+          </div>
+        </div>
+        <div class="solution-copy">
+          <h3>There's a better way: start with trust you already have.</h3>
+          <p>
+            The professionals who helped you buy your home, your agent, your lender, your insurance agent, already know and trust other quality professionals. They make recommendations every day. Those networks exist. They're just not organized anywhere you can easily access them.
+          </p>
+          <p>
+            ProxiPro puts those trusted networks at your fingertips. When you need a plumber, you don't search strangers. You browse the professionals recommended by the people who already earned your trust.
+          </p>
+          <p>
+            That's not just more convenient. It's a fundamentally better way to find someone you can trust with your home.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-section">
+    <div class="container">
+      <p class="eyebrow">How it works</p>
+      <h2>Your trusted network, organized and ready.</h2>
+      <div class="how-steps">
+        <div class="how-step">
+          <div class="how-num">1</div>
+          <h3>Connect with your trusted advisors</h3>
+          <p>Find the professionals who already know your home: your real estate agent, lender, or insurance professional. They're likely already on ProxiPro.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-num">2</div>
+          <h3>Browse their professional networks</h3>
+          <p>See the professionals they know and vouch for: plumbers, roofers, electricians, contractors. Every name is someone they'd actually recommend.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-num">3</div>
+          <h3>Find who you need, when you need them</h3>
+          <p>Filter by category and location. Every result is filtered through someone you already trust, not a paid listing from a stranger.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-num">4</div>
+          <h3>Call with confidence</h3>
+          <p>Reach out knowing your agent or lender's name is behind the introduction. That's different from a five-star badge from someone you've never met.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="find-section">
+    <div class="container">
+      <p class="eyebrow">What you can find</p>
+      <h2>Every professional a home needs, filtered through trust.</h2>
+      <div class="find-grid">
+        <div class="find-card">
+          <strong>Real Estate Agents</strong>
+          <p>Whether you're buying, selling, or just thinking ahead.</p>
+        </div>
+        <div class="find-card">
+          <strong>Lenders &amp; Mortgage Professionals</strong>
+          <p>Refinancing, home equity, or your next purchase.</p>
+        </div>
+        <div class="find-card">
+          <strong>Insurance Agents</strong>
+          <p>Home, auto, umbrella, and specialty coverage.</p>
+        </div>
+        <div class="find-card">
+          <strong>Plumbers</strong>
+          <p>Repairs, replacements, and preventive maintenance.</p>
+        </div>
+        <div class="find-card">
+          <strong>Roofers</strong>
+          <p>Inspections, repairs, full replacements, and storm damage.</p>
+        </div>
+        <div class="find-card">
+          <strong>Electricians</strong>
+          <p>Panel upgrades, repairs, EV chargers, and safety inspections.</p>
+        </div>
+        <div class="find-card">
+          <strong>HVAC Professionals</strong>
+          <p>Tune-ups, repairs, and system replacements.</p>
+        </div>
+        <div class="find-card">
+          <strong>Landscapers &amp; Lawn Care</strong>
+          <p>Design, maintenance, irrigation, and seasonal services.</p>
+        </div>
+        <div class="find-card">
+          <strong>General Contractors</strong>
+          <p>Remodels, additions, and renovation projects of every scale.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="shots">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Inside ProxiPro</p>
+        <h2>Search your area and see who is already trusted.</h2>
+        <p>Every professional on the map is connected to someone who put their name behind them. Browse from your desk or from your phone while you are standing in the driveway.</p>
+      </div>
+      <div class="shot-grid">
+        <div class="shot">
+          <picture><source srcset="assets/app-explore.webp" type="image/webp"><img src="assets/app-explore.jpg" alt="The ProxiPro map search" width="1200" height="797" loading="lazy" decoding="async"></picture>
+          <div class="shot-cap">
+            <strong>Explore your area</strong>
+            <span>Filter by category and location, and see the professionals in your area alongside the advisors who recommend them.</span>
+          </div>
+        </div>
+        <div class="shot">
+          <picture><source srcset="assets/app-phone-wide.webp" type="image/webp"><img src="assets/app-phone-wide.jpg" alt="ProxiPro on a phone" width="1200" height="800" loading="lazy" decoding="async"></picture>
+          <div class="shot-cap">
+            <strong>The same network in your pocket</strong>
+            <span>Pull up the map wherever you are, whether you are comparing options at home or standing in front of the problem.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="trust-section">
+    <div class="container">
+      <p class="eyebrow">Why trust changes everything</p>
+      <div class="trust-grid">
+        <div class="trust-copy">
+          <h2>A recommendation is only as good as the person making it.</h2>
+          <p>
+            When your agent recommends a plumber, they are not guessing. They have seen the work, they have heard back from other clients who hired that plumber, and their own name goes along with the introduction.
+          </p>
+          <p>
+            Online reviews carry no accountability of that kind, while real relationships do, and ProxiPro organizes those relationships so they are available the moment you need them.
+          </p>
+          <p>
+            The network does more than help you find someone. It helps you find the right person, one who understands that a trusted advisor's reputation is attached to the referral.
+          </p>
+        </div>
+        <div class="trust-points">
+          <div class="trust-point">
+            <div class="trust-point-icon">✓</div>
+            <div>
+              <strong>Real accountability</strong>
+              <p>Every recommendation is connected to a professional who put their reputation behind it.</p>
+            </div>
+          </div>
+          <div class="trust-point">
+            <div class="trust-point-icon">✓</div>
+            <div>
+              <strong>Always available</strong>
+              <p>The professionals connected to your trusted advisors are organized by category. When you need someone, they're already there. You don't have to dig through old texts to find the name.</p>
+            </div>
+          </div>
+          <div class="trust-point">
+            <div class="trust-point-icon">✓</div>
+            <div>
+              <strong>Networks that grow with you</strong>
+              <p>As you work with more professionals and connect with more advisors, your trusted network grows more useful over time.</p>
+            </div>
+          </div>
+          <div class="trust-point">
+            <div class="trust-point-icon">✓</div>
+            <div>
+              <strong>Free for homeowners</strong>
+              <p>Access the full network, browse professionals, and connect with confidence. There's no cost to you.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:110px 0;text-align:center;background:radial-gradient(circle at top right, rgba(73,149,205,.18), transparent 36%), #fff;">
+    <div class="container">
+      <p class="eyebrow">Start finding trusted professionals today</p>
+      <h2 style="max-width:900px;margin-inline:auto;font-size:clamp(1.9rem,3.5vw,3.3rem);">Your home deserves professionals<br>you can actually trust.</h2>
+      <p class="lead" style="max-width:640px;margin:24px auto 0;">Browse the networks of the professionals who already know your home. No guessing. No strangers. Just trusted introductions.</p>
+      <div class="hero-actions" style="justify-content:center;margin-top:32px;">
+        <a class="button button-primary" href="https://app.proxipro.com/Maps">Explore ProxiPro</a>
+        <a class="button button-ghost" href="/">Back to Home</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <svg class="footer-logo-svg" viewBox="0 0 980 219.1" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ProxiPro" overflow="visible">
+      <path fill="#1e4e8d" d="M31.9,97.1c0,0,0-.1,0-.2l-.5-.9h0c-3.6-7-5.6-14.9-5.6-23.2,0-28,22.8-50.8,50.8-50.8s50.8,22.8,50.8,50.8-13.8,38.4-31.3,46.4l8.1,14.1c24-14,39-34.2,39-60.5S113.2,6.3,76.5,6.3,10,36.2,10,72.9s2.4,20.1,6.6,28.9c0,.1.5.9,1.1,2.1.1.3.3.5.4.8,1.8,3.4,4.5,8.7,4.7,8.9l55.3,96.2,5.5-10.3c1.8-3.3,1.7-7.3-.2-10.5"/>
+      <path fill="#1e4e8d" d="M81.1,92.9l7.6,13.4c14.1-4.9,23.9-18.2,23.9-34s-16.2-36.1-36.1-36.1-36.1,16.2-36.1,36.1,1.7,12.3,4.6,17.5h0s5.3,9.3,5.3,9.3l44.8,79.1,5.5-10.3c1.8-3.3,1.7-7.3-.2-10.5l-33.5-59-8.5-15.1s-.5-1-.5-1h0s0,0,0,0c-.2-.4-.5-.9-.7-1.3-1.2-2.6-1.8-5.5-1.8-8.6,0-11.6,9.5-21.1,21.1-21.1s21.1,9.5,21.1,21.1-6.8,18.7-16.5,20.6Z"/>
+      <text font-size="144.7" transform="translate(146.7 119.3)"><tspan fill="#3a699c" font-family="Montserrat,Arial,sans-serif" font-weight="500" x="0" y="0">PROXI</tspan><tspan fill="#1e4e8d" font-family="Montserrat,Arial,sans-serif" font-weight="700" x="473.5" y="0">PRO</tspan></text>
+    </svg>
+    <ul class="footer-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/professionals">Professionals</a></li>
+      <li><a href="/homeowners">Homeowners</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/support">Support</a></li>
+    </ul>
+    <small>© 2026 ProxiPro. Built on relationships. Powered by trust.</small>
+  </div>
+</footer>
+
+<script>
+  function toggleNav() {
+    const menu = document.getElementById('navMobile');
+    menu.classList.toggle('open');
+  }
+</script>
+
+</body>
+</html>

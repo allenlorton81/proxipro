@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ProxiPro helps insurance agents stay relevant between renewals, build trusted referral partnerships, and grow through the relationships they've already earned.">
+  <title>Insurance Agents — ProxiPro</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .ind-section { padding: 104px 0; }
+    .ind-section-alt { padding: 104px 0; background: #f5f8fa; }
+    .ind-section-dark { padding: 104px 0; background: var(--navy-deep); color: #fff; }
+    .ind-section-dark .eyebrow { color: #9dc7e4; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; margin-top: 54px; }
+    .pain-list { display: grid; gap: 14px; }
+    .pain-item { padding: 22px 26px; border-left: 3px solid var(--orange); border-radius: 0 12px 12px 0; background: #fff; border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .pain-item strong { display: block; color: var(--navy); margin-bottom: 4px; }
+    .pain-item p { color: var(--muted); font-size: .97rem; }
+    .value-stack { display: grid; gap: 22px; }
+    .value-row { display: flex; gap: 18px; align-items: flex-start; }
+    .value-check { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--blue-soft); color: var(--navy); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: .85rem; margin-top: 2px; }
+    .value-row strong { display: block; color: var(--navy); margin-bottom: 4px; }
+    .value-row p { color: var(--muted); font-size: .97rem; }
+    .feature-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 50px; }
+    .feat { padding: 28px; border: 1px solid rgba(255,255,255,.12); border-radius: var(--radius-lg); background: rgba(255,255,255,.07); }
+    .feat h3 { font-size: 1.1rem; margin-bottom: 10px; }
+    .feat p { color: rgba(255,255,255,.68); font-size: .96rem; }
+    .cta-section { padding: 110px 0; text-align: center; background: radial-gradient(circle at top left, rgba(73,149,205,.18), transparent 36%), #fff; }
+    @media (max-width: 940px) { .feature-strip { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .ind-section, .ind-section-alt, .ind-section-dark { padding: 64px 0; } .two-col { grid-template-columns: 1fr; gap: 36px; } .feature-strip { grid-template-columns: 1fr; } .cta-section { padding: 72px 0; } }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap">
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/"><picture><source srcset="/assets/proxipro-lockup.webp" type="image/webp"><img class="nav-lockup" src="/assets/proxipro-lockup.png" alt="ProxiPro. Built on relationships. Powered by trust." width="1000" height="222" fetchpriority="high" decoding="async"></picture></a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li class="nav-item"><a href="/professionals" class="active">For Professionals <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <ul class="nav-dropdown">
+          <li><a href="/professionals">All Professionals</a></li><li><a href="/real-estate">Real Estate Agents</a></li><li><a href="/lending">Lenders</a></li><li><a href="/insurance">Insurance Agents</a></li><li><a href="/service-providers">Service Providers</a></li>
+        </ul>
+      </li>
+      <li><a href="/homeowners">For Homeowners</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/support">Support</a></li>
+    </ul>
+    <a class="button button-primary nav-cta" href="https://app.proxipro.com/Maps">Get Started</a>
+    <button class="nav-toggle" aria-label="Open navigation menu" onclick="toggleNav()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="/">Home</a><span class="mobile-section">For Professionals</span><a href="/professionals">All Professionals</a><a href="/real-estate">Real Estate Agents</a><a href="/lending">Lenders</a><a href="/insurance">Insurance Agents</a><a href="/service-providers">Service Providers</a><span class="mobile-section">For Homeowners</span><a href="/homeowners">For Homeowners</a><a href="/about">About</a><a href="/support">Support</a><a class="button button-primary" href="https://app.proxipro.com/Maps">Get Started</a>
+  </div>
+</nav>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">For Insurance Agents</p>
+      <h1>The policy renews yearly.<br><span>Your relationship can grow every day.</span></h1>
+      <p class="lead">Insurance agents who build strong referral partnerships and stay useful to clients between renewals grow faster and keep clients longer. ProxiPro makes that possible without a separate marketing budget.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://app.proxipro.com/Maps">Build Your ProxiPro Profile</a>
+        <a class="button button-outline" href="/professionals">All Professional Features</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-strip" style="background:linear-gradient(135deg,#f28a22 0%,#d97412 100%);">
+    <div class="container">
+      <p class="eyebrow" style="color:rgba(255,255,255,.65);text-align:center;">Why referrals drive insurance growth</p>
+      <h2 style="color:#fff;text-align:center;margin-top:12px;text-wrap:balance;">The policy renews yearly. Your relationship can grow every day.</h2>
+      <div class="stats-grid" style="margin-top:48px;">
+        <div class="stat-item">
+          <strong>#1</strong>
+          <span>trigger event for homeowners shopping for insurance is a new home purchase, making agent-lender relationships critical</span>
+        </div>
+        <div class="stat-item">
+          <strong>92%</strong>
+          <span>of consumers trust personal recommendations above all other forms of advertising (Nielsen)</span>
+        </div>
+        <div class="stat-item">
+          <strong>37%</strong>
+          <span>higher retention rate for clients who come through a personal referral compared to cold leads</span>
+        </div>
+        <div class="stat-item">
+          <strong>10+</strong>
+          <span>years: the average duration of a homeowner's relationship with a trusted insurance agent when service stays proactive</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ind-section-alt">
+    <div class="container">
+      <p class="eyebrow">The problem</p>
+      <h2>Annual renewal isn't relational stewardship.</h2>
+      <div class="two-col">
+        <div class="pain-list">
+          <div class="pain-item">
+            <strong>Clients only think about you at renewal time</strong>
+            <p>Without regular touchpoints, insurance feels transactional. When price comparison season comes, there's no relationship to compete with a cheaper quote.</p>
+          </div>
+          <div class="pain-item">
+            <strong>Agent and lender referrals require constant relationship maintenance</strong>
+            <p>The real estate and lending professionals who could send you business need a consistent, visible reason to think of you when a new client needs coverage.</p>
+          </div>
+          <div class="pain-item">
+            <strong>New homeowners need your help immediately but don't know who to call</strong>
+            <p>Every home purchase creates an immediate insurance need. Most new buyers default to a Google search because nobody connected them to a trusted agent at closing.</p>
+          </div>
+          <div class="pain-item">
+            <strong>Life changes create policy needs nobody tells you about</strong>
+            <p>Renovations, new vehicles, umbrella needs, and business-from-home situations are all changes clients experience without thinking to call their insurance agent.</p>
+          </div>
+        </div>
+        <div class="value-stack">
+          <h3 style="color:var(--navy);margin-bottom:8px;">ProxiPro puts you where clients are already looking.</h3>
+          <div class="value-row"><div class="value-check">✓</div><div><strong>Become part of the networks homeowners actually use</strong><p>When agents and lenders include you in their ProxiPro network, new homeowners see your name as a trusted recommendation, not a cold search result.</p></div></div>
+          <div class="value-row"><div class="value-check">✓</div><div><strong>Stay useful between renewals without extra effort</strong><p>Your profile stays connected to clients year-round. When they need something, they find you, not because you called, but because you never disappeared.</p></div></div>
+          <div class="value-row"><div class="value-check">✓</div><div><strong>Build formal referral relationships with agents and lenders</strong><p>Mortgage and real estate closings happen every day. ProxiPro helps you be the insurance professional those trusted advisors consistently recommend.</p></div></div>
+          <div class="value-row"><div class="value-check">✓</div><div><strong>Share your network and add value beyond the policy</strong><p>Connect clients with the home service providers they need. When you're the resource they turn to for more than coverage, you become irreplaceable.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ind-section-dark">
+    <div class="container">
+      <p class="eyebrow">How ProxiPro works for insurance agents</p>
+      <h2>Stay connected. Stay relevant. Stay recommended.</h2>
+      <div class="feature-strip">
+        <div class="feat"><h3>Professional Profile</h3><p>Communicate your coverage specialties, carrier relationships, and the kind of clients you serve best. A profile agents and lenders trust enough to share.</p></div>
+        <div class="feat"><h3>Agent &amp; Lender Partnerships</h3><p>Build visible referral relationships with the real estate and lending professionals who work with new homeowners every day. Your name is in their network when coverage is needed.</p></div>
+        <div class="feat"><h3>Client Access Between Renewals</h3><p>Past clients stay connected to your profile. When life changes create new coverage needs, you're the professional they can find without starting from scratch.</p></div>
+        <div class="feat"><h3>Trusted Network Sharing</h3><p>Add the agents, lenders, and contractors you recommend. Become the resource your clients rely on for every home-related decision, not just insurance.</p></div>
+        <div class="feat"><h3>Home Purchase Pipeline</h3><p>New homebuyers have an immediate need for coverage. When you're inside the networks of the agents closing their deals, you're the natural first call.</p></div>
+        <div class="feat"><h3>Reputation Building</h3><p>Every client you help, every recommendation you share, and every relationship you strengthen contributes to a professional reputation that generates business without advertising.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <p class="eyebrow">Built for agents who grow through trust</p>
+      <h2 style="max-width:980px;margin-inline:auto;font-size:clamp(1.9rem,3.5vw,3.3rem);">The renewal is once a year.<br>The relationship shouldn't be.</h2>
+      <p class="lead" style="max-width:640px;margin:24px auto 0;">Build your ProxiPro profile, connect with agents and lenders in your market, and start creating the referral pipeline your business deserves.</p>
+      <div class="hero-actions" style="justify-content:center;margin-top:32px;">
+        <a class="button button-primary" href="https://app.proxipro.com/Maps">Get Started with ProxiPro</a>
+        <a class="button button-ghost" href="/professionals">All Professional Features</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <svg class="footer-logo-svg" viewBox="0 0 980 219.1" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ProxiPro" overflow="visible"><path fill="#1e4e8d" d="M31.9,97.1c0,0,0-.1,0-.2l-.5-.9h0c-3.6-7-5.6-14.9-5.6-23.2,0-28,22.8-50.8,50.8-50.8s50.8,22.8,50.8,50.8-13.8,38.4-31.3,46.4l8.1,14.1c24-14,39-34.2,39-60.5S113.2,6.3,76.5,6.3,10,36.2,10,72.9s2.4,20.1,6.6,28.9c0,.1.5.9,1.1,2.1.1.3.3.5.4.8,1.8,3.4,4.5,8.7,4.7,8.9l55.3,96.2,5.5-10.3c1.8-3.3,1.7-7.3-.2-10.5"/><path fill="#1e4e8d" d="M81.1,92.9l7.6,13.4c14.1-4.9,23.9-18.2,23.9-34s-16.2-36.1-36.1-36.1-36.1,16.2-36.1,36.1,1.7,12.3,4.6,17.5h0s5.3,9.3,5.3,9.3l44.8,79.1,5.5-10.3c1.8-3.3,1.7-7.3-.2-10.5l-33.5-59-8.5-15.1s-.5-1-.5-1h0s0,0,0,0c-.2-.4-.5-.9-.7-1.3-1.2-2.6-1.8-5.5-1.8-8.6,0-11.6,9.5-21.1,21.1-21.1s21.1,9.5,21.1,21.1-6.8,18.7-16.5,20.6Z"/><text font-size="144.7" transform="translate(146.7 119.3)"><tspan fill="#3a699c" font-family="Montserrat,Arial,sans-serif" font-weight="500" x="0" y="0">PROXI</tspan><tspan fill="#1e4e8d" font-family="Montserrat,Arial,sans-serif" font-weight="700" x="473.5" y="0">PRO</tspan></text></svg>
+    <ul class="footer-links"><li><a href="/">Home</a></li><li><a href="/professionals">Professionals</a></li><li><a href="/homeowners">Homeowners</a></li><li><a href="/about">About</a></li><li><a href="/support">Support</a></li></ul>
+    <small>© 2026 ProxiPro. Built on relationships. Powered by trust.</small>
+  </div>
+</footer>
+<script>function toggleNav(){document.getElementById('navMobile').classList.toggle('open');}</script>
+</body>
+</html>

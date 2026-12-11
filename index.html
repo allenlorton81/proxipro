@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ProxiPro gives trusted professional relationships a platform. Built on relationships. Powered by trust.">
+  <meta name="description" content="ProxiPro gives trusted professional relationships a platform. Built for homeowners and the professionals who serve them.">
   <title>ProxiPro — Built on Relationships. Powered by Trust.</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="preload" as="image" href="assets/app-phone-crop-v2.webp" type="image/webp">
   <style>
     /* ── Hero ── */
     .hero {
@@ -76,20 +77,11 @@
     }
 
     .hero-copy .lead {
-      max-width: 760px;
+      max-width: 680px;
       margin-top: 26px;
       color: rgba(255,255,255,.88);
       text-shadow: 0 1px 2px rgba(0,0,0,.25);
-    }
-
-    .hero-copy .lead strong {
-      display: block;
-      width: max-content;
-      max-width: 100%;
-      font-size: clamp(1.35rem, 2.05vw, 2rem);
-      line-height: 1.2;
-      letter-spacing: -.02em;
-      color: #fff;
+      font-size: clamp(1.08rem, 1.6vw, 1.25rem);
     }
 
     .hero .eyebrow { color: #b9d8ee; }
@@ -137,193 +129,55 @@
 
     .reputation-grid {
       display: grid;
-      grid-template-columns: 1.08fr .92fr;
-      gap: 64px;
-      align-items: center;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: start;
     }
 
     .reputation .eyebrow { color: #9dc7e4; }
 
     .reputation-copy h2 {
-      max-width: 760px;
-      font-size: clamp(2.75rem, 4.1vw, 4.25rem);
-      line-height: .98;
-      letter-spacing: -.04em;
+      max-width: 560px;
+      font-size: clamp(2.25rem, 3.2vw, 3.1rem);
+      line-height: 1.06;
+      letter-spacing: -.025em;
     }
 
-    .reputation-heading span { display: block; white-space: nowrap; }
+    .reputation-heading span { display: block; }
 
     .reputation-copy p {
-      margin-top: 24px;
-      color: rgba(255,255,255,.76);
-      font-size: 1.15rem;
+      margin-top: 22px;
+      max-width: 46ch;
+      color: rgba(255,255,255,.72);
+      font-size: 1.0625rem;
+      line-height: 1.7;
     }
 
-    .reputation-list { display: grid; gap: 14px; }
+    .reputation-list { display: grid; gap: 12px; }
 
     .reputation-item {
-      padding: 23px 25px;
-      border: 1px solid rgba(255,255,255,.15);
-      border-radius: 17px;
-      background: rgba(255,255,255,.07);
+      padding: 24px 26px;
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 14px;
+      background: rgba(255,255,255,.06);
     }
 
     .reputation-item strong {
       display: block;
-      margin-bottom: 12px;
-      font-size: 1.18rem;
-      line-height: 1.25;
+      margin-bottom: 8px;
+      font-size: .975rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #fff;
     }
 
     .reputation-value {
       display: block;
-      color: rgba(255,255,255,.78);
-      font-size: 1rem;
-      line-height: 1.45;
-      font-style: italic;
+      color: rgba(255,255,255,.72);
+      font-size: 1.0125rem;
+      line-height: 1.55;
+      font-style: normal;
       font-weight: 400;
-    }
-
-    /* ── Personas ── */
-    .personas {
-      padding: 118px 0;
-      background: #f5f8fa;
-    }
-
-    .section-heading {
-      max-width: 900px;
-      margin-bottom: 60px;
-    }
-
-    .section-heading .lead { margin-top: 22px; }
-
-    .persona {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 70px;
-      align-items: center;
-      padding: 62px 0;
-      border-top: 1px solid var(--line);
-    }
-
-    .persona:first-of-type {
-      padding-top: 0;
-      border-top: 0;
-    }
-
-    .persona:nth-child(even) .persona-media { order: -1; }
-
-    .persona-title {
-      margin-top: 14px;
-      color: var(--navy);
-      font-size: clamp(1.85rem, 3vw, 2.9rem);
-    }
-
-    .persona-copy > p:not(.eyebrow) {
-      margin-top: 22px;
-      color: var(--muted);
-      font-size: 1.08rem;
-    }
-
-    .persona-points {
-      display: grid;
-      gap: 12px;
-      margin: 28px 0 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .persona-points li {
-      position: relative;
-      padding-left: 27px;
-      font-weight: 700;
-    }
-
-    .persona-points li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: var(--blue);
-      font-weight: 900;
-    }
-
-    .persona-media {
-      box-shadow: var(--shadow);
-    }
-
-    .persona-media img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    /* ── Platform ── */
-    .platform { padding: 118px 0; }
-
-    .platform-intro {
-      display: grid;
-      grid-template-columns: .9fr 1.1fr;
-      gap: 60px;
-      align-items: end;
-    }
-
-    .platform-showcase {
-      display: grid;
-      grid-template-columns: 1.25fr .75fr;
-      gap: 24px;
-      margin-top: 54px;
-    }
-
-    .showcase-large,
-    .showcase-small {
-      box-shadow: var(--shadow);
-    }
-
-    .showcase-large img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .showcase-stack { display: grid; gap: 24px; }
-
-    .showcase-small img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .feature-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-      margin-top: 28px;
-    }
-
-    .feature-card {
-      min-height: 210px;
-      padding: 28px;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-lg);
-      background: #fff;
-    }
-
-    .feature-number {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 44px;
-      height: 44px;
-      margin-bottom: 30px;
-      color: #fff;
-      border-radius: 50%;
-      background: var(--navy);
-      font-weight: 900;
-    }
-
-    .feature-card p {
-      margin-top: 12px;
-      color: var(--muted);
     }
 
     /* ── Difference ── */
@@ -406,16 +260,7 @@
     .final-cta .hero-actions { justify-content: center; margin-top: 24px; }
 
     /* ── Responsive ── */
-    @media (max-width: 940px) {
-      .persona:nth-child(even) .persona-media { order: 0; }
-      .feature-grid { grid-template-columns: repeat(2, 1fr); }
-      .showcase-large img { min-height: auto; }
-    }
-
     @media (max-width: 640px) {
-      .reputation-item strong { white-space: normal; }
-      .reputation-heading span { white-space: normal; }
-
       .hero {
         min-height: auto;
         padding-top: 60px;
@@ -443,27 +288,60 @@
       .reputation { padding: 64px 0; }
       .reputation-grid { grid-template-columns: 1fr; gap: 40px; }
 
-      .personas { padding: 64px 0; }
-      .persona {
-        grid-template-columns: 1fr;
-        gap: 32px;
-        padding: 40px 0;
-      }
-      .persona:nth-child(even) .persona-media { order: 0; }
-
-      .platform { padding: 64px 0; }
-      .platform-intro { grid-template-columns: 1fr; gap: 32px; }
-      .platform-showcase { grid-template-columns: 1fr; }
-      .showcase-large { min-height: 280px; }
-      .showcase-large img { min-height: auto; }
-
-      .feature-grid { grid-template-columns: 1fr; }
-
       .difference { padding: 64px 0; }
       .difference-grid { grid-template-columns: 1fr; }
       .difference-card { padding: 28px; }
 
       .final-cta { padding: 72px 0; }
+    }
+
+    /* ── App showcase ── */
+    .appshow {
+      position: relative;
+      overflow: hidden;
+      padding: 104px 0;
+      color: #fff;
+      background: var(--navy-deep);
+    }
+    .appshow-veil {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 78% 50%, rgba(45,111,163,.35), transparent 58%);
+    }
+    .appshow .container { position: relative; z-index: 2; }
+    .appshow-grid {
+      display: grid;
+      grid-template-columns: 1fr .92fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .appshow .eyebrow { color: #9dc7e4; }
+    .appshow h2 {
+      max-width: 560px;
+      font-size: clamp(2.1rem, 3.1vw, 3rem);
+      line-height: 1.07;
+      letter-spacing: -.025em;
+    }
+    .appshow p {
+      max-width: 46ch;
+      margin-top: 22px;
+      color: rgba(255,255,255,.8);
+      font-size: 1.0625rem;
+      line-height: 1.7;
+    }
+    .appshow .hero-actions { margin-top: 32px; }
+    .appshow-media {
+      background: rgba(255,255,255,.07);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 30px 70px rgba(0,0,0,.42);
+      border: 1px solid rgba(255,255,255,.12);
+    }
+    .appshow-media img { display: block; width: 100%; height: auto; }
+    @media (max-width: 900px) {
+      .appshow { padding: 66px 0; }
+      .appshow-grid { grid-template-columns: 1fr; gap: 38px; }
     }
   </style>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -475,19 +353,26 @@
 
 <nav class="nav">
   <div class="nav-inner">
-    <a class="nav-logo" href="/">
-      <svg viewBox="0 0 980 219.1" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ProxiPro" overflow="visible">
-        <path fill="#1e4e8d" d="M31.9,97.1c0,0,0-.1,0-.2l-.5-.9h0c-3.6-7-5.6-14.9-5.6-23.2,0-28,22.8-50.8,50.8-50.8s50.8,22.8,50.8,50.8-13.8,38.4-31.3,46.4l8.1,14.1c24-14,39-34.2,39-60.5S113.2,6.3,76.5,6.3,10,36.2,10,72.9s2.4,20.1,6.6,28.9c0,.1.5.9,1.1,2.1.1.3.3.5.4.8,1.8,3.4,4.5,8.7,4.7,8.9l55.3,96.2,5.5-10.3c1.8-3.3,1.7-7.3-.2-10.5"/>
-        <path fill="#1e4e8d" d="M81.1,92.9l7.6,13.4c14.1-4.9,23.9-18.2,23.9-34s-16.2-36.1-36.1-36.1-36.1,16.2-36.1,36.1,1.7,12.3,4.6,17.5h0s5.3,9.3,5.3,9.3l44.8,79.1,5.5-10.3c1.8-3.3,1.7-7.3-.2-10.5l-33.5-59-8.5-15.1s-.5-1-.5-1h0s0,0,0,0c-.2-.4-.5-.9-.7-1.3-1.2-2.6-1.8-5.5-1.8-8.6,0-11.6,9.5-21.1,21.1-21.1s21.1,9.5,21.1,21.1-6.8,18.7-16.5,20.6Z"/>
-        <text font-size="144.7" transform="translate(146.7 119.3)"><tspan fill="#3a699c" font-family="Montserrat,Arial,sans-serif" font-weight="500" x="0" y="0">PROXI</tspan><tspan fill="#1e4e8d" font-family="Montserrat,Arial,sans-serif" font-weight="700" x="473.5" y="0">PRO</tspan></text>
-      </svg>
-    </a>
+    <a class="nav-logo" href="/"><picture><source srcset="/assets/proxipro-lockup.webp" type="image/webp"><img class="nav-lockup" src="/assets/proxipro-lockup.png" alt="ProxiPro. Built on relationships. Powered by trust." width="1000" height="222" fetchpriority="high" decoding="async"></picture></a>
     <ul class="nav-links">
       <li><a href="/" class="active">Home</a></li>
+      <li class="nav-item">
+        <a href="/professionals">For Professionals
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <ul class="nav-dropdown">
+          <li><a href="/professionals">All Professionals</a></li>
+          <li><a href="/real-estate">Real Estate Agents</a></li>
+          <li><a href="/lending">Lenders</a></li>
+          <li><a href="/insurance">Insurance Agents</a></li>
+          <li><a href="/service-providers">Service Providers</a></li>
+        </ul>
+      </li>
+      <li><a href="/homeowners">For Homeowners</a></li>
       <li><a href="/about">About</a></li>
       <li><a href="/support">Support</a></li>
     </ul>
-    <a class="button button-primary nav-cta" href="https://app.proxipro.com">Get Started</a>
+    <a class="button button-primary nav-cta" href="https://app.proxipro.com/Maps">Get Started</a>
     <button class="nav-toggle" aria-label="Open navigation menu" onclick="toggleNav()">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
         <line x1="3" y1="6" x2="21" y2="6"/>
@@ -498,22 +383,27 @@
   </div>
   <div class="nav-mobile" id="navMobile">
     <a href="/">Home</a>
+    <span class="mobile-section">For Professionals</span>
+    <a href="/professionals">All Professionals</a>
+    <a href="/real-estate">Real Estate Agents</a>
+    <a href="/lending">Lenders</a>
+    <a href="/insurance">Insurance Agents</a>
+    <a href="/service-providers">Service Providers</a>
+    <span class="mobile-section">For Homeowners</span>
+    <a href="/homeowners">For Homeowners</a>
     <a href="/about">About</a>
     <a href="/support">Support</a>
-    <a class="button button-primary" href="https://app.proxipro.com">Get Started</a>
+    <a class="button button-primary" href="https://app.proxipro.com/Maps">Get Started</a>
   </div>
 </nav>
 
 <main>
   <section class="hero" id="home">
-    <video class="hero-video" autoplay muted loop playsinline preload="auto">
-      <source src="assets/proxihero3.mp4" type="video/mp4">
-    </video>
+    <video class="hero-video" autoplay muted loop playsinline preload="none" poster="assets/hero-poster.jpg" data-src="assets/hero-loop-hq.mp4"></video>
     <div class="hero-overlay" aria-hidden="true"></div>
 
     <div class="container hero-grid">
       <div class="hero-copy">
-        <img class="brand-lockup" src="assets/ProxiProLogo.png" alt="ProxiPro">
         <h1 class="hero-title">
           <span class="line1">Built on relationships.</span>
           <span class="line2">Powered by trust.</span>
@@ -524,8 +414,36 @@
           ProxiPro helps homeowners discover trusted professionals through the relationships they already have while empowering those professionals to strengthen referrals, stay connected, and continue creating value long after the original transaction ends.
         </p>
         <div class="hero-actions">
-          <a class="button button-primary" href="https://app.proxipro.com">Get Started</a>
+          <a class="button button-primary" href="https://app.proxipro.com/Maps">Get Started</a>
           <a class="button button-outline" href="/about">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Audience fork -->
+  <section class="fork-section">
+    <div class="container">
+      <p class="eyebrow" style="text-align:center;font-size:.92rem;">Who ProxiPro is for</p>
+      <h2 style="text-align:center;max-width:760px;margin-inline:auto;">One platform. Two sides of a trusted relationship.</h2>
+      <div class="fork-grid">
+        <div class="fork-card pro">
+          <p class="eyebrow">For Professionals</p>
+          <h3>Earn the relationship once. Keep creating value forever.</h3>
+          <p>ProxiPro helps real estate agents, lenders, insurance professionals, and home service providers stay connected to clients, build a shareable professional network, and grow business through the trust they've already earned.</p>
+          <a class="fork-cta" href="/professionals">
+            See how it works for professionals
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="fork-card homeowner">
+          <p class="eyebrow">For Homeowners</p>
+          <h3>Stop guessing.<br>Find professionals through people you already trust.</h3>
+          <p>Stop guessing. Stop relying on anonymous online reviews. ProxiPro gives you access to the professional networks of the people who already know your home and have already earned your confidence.</p>
+          <a class="fork-cta" href="/homeowners">
+            See how it works for homeowners
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
         </div>
       </div>
     </div>
@@ -540,7 +458,7 @@
           <p class="lead">
             Every home purchase creates a network of trusted professionals who helped make it happen. But once the transaction ends, those relationships become fragmented across text messages, emails, business cards, and memory.
           </p>
-          <p class="lead">
+          <p class="lead" style="margin-top:16px;">
             ProxiPro gives those trusted connections a place to stay organized, visible, and valuable long after closing day.
           </p>
         </div>
@@ -552,7 +470,7 @@
           <p>
             Real estate agents recommend lenders. Lenders introduce insurance professionals. Insurance agents connect homeowners with contractors. Service providers build partnerships with the professionals who know their work and trust their reputation.
           </p>
-          <p>
+          <p style="margin-top:14px;">
             ProxiPro does not create that behavior. It organizes it, strengthens it, and gives every trusted connection a permanent place to live.
           </p>
         </article>
@@ -562,8 +480,8 @@
           <p>
             A recommendation means more when it comes from someone who has already earned your confidence. Trust changes the quality of the introduction, the first conversation, and the relationship that follows.
           </p>
-          <p>
-            Every successful referral adds value to the client, strengthens the professionals involved, and makes the entire network more useful. For homeowners, that means less guesswork and more confidence every time they need help caring for their home.
+          <p style="margin-top:14px;">
+            Every successful referral adds value to the client, strengthens the professionals involved, and makes the entire network more useful.
           </p>
         </article>
       </div>
@@ -586,7 +504,7 @@
       <div class="reputation-list">
         <div class="reputation-item">
           <strong>For the professional making the referral</strong>
-          <span class="reputation-value">Stay useful, visible, and connected to the client.</span>
+          <span class="reputation-value">Stay useful, visible, and connected to the client long after the transaction.</span>
         </div>
         <div class="reputation-item">
           <strong>For the professional receiving the referral</strong>
@@ -600,128 +518,25 @@
     </div>
   </section>
 
-  <section class="personas" id="who-it-serves">
-    <div class="container">
-      <div class="section-heading">
-        <p class="eyebrow">What ProxiPro means for you</p>
-        <h2>One connected platform. Different value for every person in the network.</h2>
-        <p class="lead">
-          ProxiPro serves the entire home and property ecosystem while giving each participant a clear reason to stay connected.
-        </p>
-      </div>
-
-      <article class="persona">
-        <div class="persona-copy">
-          <p class="eyebrow">Real estate agents, lenders, and insurance professionals</p>
-          <h3 class="persona-title">You earned the relationship. Keep creating value.</h3>
-          <p>
-            You spend weeks or months earning a client's trust. The relationship should not disappear when the transaction or renewal is complete. ProxiPro gives clients ongoing access to the professionals you trust, while keeping you useful and visible throughout the lifetime of the home.
-          </p>
-          <ul class="persona-points">
-            <li>Share your full trusted network from one professional profile.</li>
-            <li>Stay relevant between transactions and annual renewals.</li>
-            <li>Give clients an organized place to find the professionals you recommend.</li>
-            <li>Strengthen the relationships that continue generating business.</li>
-          </ul>
-        </div>
-        <div class="persona-media">
-          <img src="assets/ss-profile.jpg" alt="ProxiPro professional profile" loading="lazy">
-        </div>
-      </article>
-
-      <article class="persona">
-        <div class="persona-copy">
-          <p class="eyebrow">Service providers</p>
-          <h3 class="persona-title">Stop competing for strangers. Grow through trusted introductions.</h3>
-          <p>
-            Great work should lead to stronger relationships, more referrals, and a business that becomes easier to manage. ProxiPro helps service providers build a professional presence, connect with trusted referral partners, and bring everyday business tools together in one place.
-          </p>
-          <ul class="persona-points">
-            <li>Become part of the networks trusted advisors share with homeowners.</li>
-            <li>Present your company through a professional, shareable profile.</li>
-            <li>Build stronger relationships with the professionals who recommend you.</li>
-            <li>Organize estimates, invoices, teams, forms, communication, and payments.</li>
-          </ul>
-        </div>
-        <div class="persona-media">
-          <img src="assets/ss-dashboard.jpg" alt="ProxiPro business dashboard" loading="lazy">
-        </div>
-      </article>
-
-      <article class="persona">
-        <div class="persona-copy">
-          <p class="eyebrow">Homeowners</p>
-          <h3 class="persona-title">Find professionals through people you already trust.</h3>
-          <p>
-            Finding a plumber, electrician, roofer, lender, or insurance professional should not depend on anonymous reviews and guesswork. ProxiPro gives homeowners an organized view of the professional networks connected to people they already know and trust.
-          </p>
-          <ul class="persona-points">
-            <li>Explore professionals by category and location.</li>
-            <li>See the network behind each recommendation.</li>
-            <li>Contact the right person without searching old texts or asking around.</li>
-            <li>Use a network that becomes more useful as trusted connections grow.</li>
-          </ul>
-        </div>
-        <div class="persona-media">
-          <img src="assets/ss-explore.jpg" alt="ProxiPro explore map" loading="lazy">
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="platform" id="platform">
-    <div class="container">
-      <div class="platform-intro">
-        <div>
-          <p class="eyebrow">The platform behind the relationships</p>
-          <h2>Relationships need more than a contact list.</h2>
-        </div>
-        <p class="lead">
-          They need organization, visibility, communication, follow-through, and accountability. ProxiPro brings those needs together in one connected platform built around the way trusted professionals already work.
-        </p>
-      </div>
-
-      <div class="platform-showcase">
-        <div class="showcase-large" id="showcaseLarge">
-          <img src="assets/ss-referral.jpg" alt="ProxiPro platform" loading="lazy">
-        </div>
-
-        <div class="showcase-stack">
-          <div class="showcase-small">
-            <img src="assets/ss-bookmarks1.jpg" alt="ProxiPro bookmarks" loading="lazy">
-          </div>
-          <div class="showcase-small">
-            <img src="assets/ss-bookmarks2.jpg" alt="ProxiPro network map" loading="lazy">
-          </div>
+  
+  <section class="appshow">
+    <div class="appshow-veil" aria-hidden="true"></div>
+    <div class="container appshow-grid">
+      <div class="appshow-copy">
+        <p class="eyebrow">The platform</p>
+        <h2>Relationships need more than a contact list.</h2>
+        <p>ProxiPro puts the professionals you trust on a map you can actually use. Search your area, see who the people you rely on already vouch for, and reach the right person without starting from a stranger.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://app.proxipro.com/Maps">Explore the Map</a>
         </div>
       </div>
-
-      <div class="feature-grid">
-        <article class="feature-card">
-          <span class="feature-number">01</span>
-          <h3>Build your network</h3>
-          <p>Add the professionals you already know, trust, and recommend.</p>
-        </article>
-        <article class="feature-card">
-          <span class="feature-number">02</span>
-          <h3>Share trusted connections</h3>
-          <p>Give clients access to an organized professional network.</p>
-        </article>
-        <article class="feature-card">
-          <span class="feature-number">03</span>
-          <h3>Stay connected</h3>
-          <p>Keep relationships useful beyond the original transaction.</p>
-        </article>
-        <article class="feature-card">
-          <span class="feature-number">04</span>
-          <h3>Run the business</h3>
-          <p>Bring communication, transactions, teams, forms, and payments together.</p>
-        </article>
+      <div class="appshow-media">
+        <picture><source srcset="assets/app-phone-crop-v2.webp" type="image/webp"><img src="assets/app-phone-crop-v2.jpg" alt="ProxiPro open on a phone" width="900" height="943" fetchpriority="high" decoding="async"></picture>
       </div>
     </div>
   </section>
 
-  <section class="difference">
+<section class="difference">
     <div class="container">
       <p class="eyebrow">The ProxiPro difference</p>
       <h2>Other platforms sell leads.<br>ProxiPro strengthens relationships.</h2>
@@ -763,8 +578,8 @@
 
       <p class="lead">Give the relationships behind your business the platform they deserve.</p>
 
-      <div class="hero-actions">
-        <a class="button button-primary" href="https://app.proxipro.com">Get Started with ProxiPro</a>
+      <div class="hero-actions" style="justify-content:center;margin-top:24px;">
+        <a class="button button-primary" href="https://app.proxipro.com/Maps">Get Started with ProxiPro</a>
         <a class="button button-ghost" href="/about">Learn About Us</a>
       </div>
     </div>
@@ -780,6 +595,8 @@
     </svg>
     <ul class="footer-links">
       <li><a href="/">Home</a></li>
+      <li><a href="/professionals">Professionals</a></li>
+      <li><a href="/homeowners">Homeowners</a></li>
       <li><a href="/about">About</a></li>
       <li><a href="/support">Support</a></li>
     </ul>
@@ -794,5 +611,18 @@
   }
 </script>
 
+<script>
+window.addEventListener('load', function () {
+  var v = document.querySelector('.hero-video');
+  if (!v || !v.dataset.src) return;
+  var s = document.createElement('source');
+  s.src = v.dataset.src;
+  s.type = 'video/mp4';
+  v.appendChild(s);
+  v.load();
+  var p = v.play();
+  if (p && p.catch) p.catch(function () {});
+});
+</script>
 </body>
 </html>

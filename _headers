@@ -1,0 +1,14 @@
+/assets/hero-loop-hq.mp4
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/proxipro-lockup.png
+  Cache-Control: public, max-age=3600
+
+/assets/proxipro-lockup.webp
+  Cache-Control: public, max-age=3600
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/styles.css
+  Cache-Control: public, max-age=3600

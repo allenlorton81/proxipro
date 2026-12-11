@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ProxiPro helps plumbers grow through trusted referrals from the agents, lenders, and insurance professionals homeowners already rely on.">
+  <title>Plumbers — ProxiPro</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .ind-section { padding: 104px 0; }
+    .ind-section-alt { padding: 104px 0; background: #f5f8fa; }
+    .ind-section-dark { padding: 104px 0; background: var(--navy-deep); color: #fff; }
+    .ind-section-dark .eyebrow { color: #9dc7e4; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; margin-top: 54px; }
+    .pain-list { display: grid; gap: 14px; }
+    .pain-item { padding: 22px 26px; border-left: 3px solid var(--orange); border-radius: 0 12px 12px 0; background: #fff; border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .pain-item strong { display: block; color: var(--navy); margin-bottom: 4px; }
+    .pain-item p { color: var(--muted); font-size: .97rem; }
+    .value-stack { display: grid; gap: 22px; }
+    .value-row { display: flex; gap: 18px; align-items: flex-start; }
+    .value-check { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--blue-soft); color: var(--navy); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: .85rem; margin-top: 2px; }
+    .value-row strong { display: block; color: var(--navy); margin-bottom: 4px; }
+    .value-row p { color: var(--muted); font-size: .97rem; }
+    .feature-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 50px; }
+    .feat { padding: 28px; border: 1px solid rgba(255,255,255,.12); border-radius: var(--radius-lg); background: rgba(255,255,255,.07); }
+    .feat h3 { font-size: 1.1rem; margin-bottom: 10px; }
+    .feat p { color: rgba(255,255,255,.68); font-size: .96rem; }
+    .cta-section { padding: 110px 0; text-align: center; background: radial-gradient(circle at top left, rgba(73,149,205,.18), transparent 36%), #fff; }
+    @media (max-width: 940px) { .feature-strip { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .ind-section, .ind-section-alt, .ind-section-dark { padding: 64px 0; } .two-col { grid-template-columns: 1fr; gap: 36px; } .feature-strip { grid-template-columns: 1fr; } .cta-section { padding: 72px 0; } }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap">
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/"><picture><source srcset="/assets/proxipro-lockup.webp" type="image/webp"><img class="nav-lockup" src="/assets/proxipro-lockup.png" alt="ProxiPro. Built on relationships. Powered by trust." width="1000" height="222" fetchpriority="high" decoding="async"></picture></a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li class="nav-item"><a href="/professionals" class="active">For Professionals <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <ul class="nav-dropdown">
+          <li><a href="/professionals">All Professionals</a></li><li><a href="/real-estate">Real Estate Agents</a></li><li><a href="/lending">Lenders</a></li><li><a href="/insurance">Insurance Agents</a></li><li><a href="/service-providers">Service Providers</a></li>
+        </ul>
+      </li>
+      <li><a href="/homeowners">For Homeowners</a></li>
+      <li><a href="/about">About</a></li>
+    </ul>
+    <a class="button button-primary nav-cta" href="https://app.proxipro.com/Maps">Get Started</a>
+    <button class="nav-toggle" aria-label="Open navigation menu" onclick="toggleNav()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="/">Home</a><span class="mobile-section">For Professionals</span><a href="/professionals">All Professionals</a><a href="/real-estate">Real Estate Agents</a><a href="/lending">Lenders</a><a href="/insurance">Insurance Agents</a><a href="/service-providers">Service Providers</a><span class="mobile-section">For Homeowners</span><a href="/homeowners">For Homeowners</a><a href="/about">About</a><a class="button button-primary" href="https://app.proxipro.com/Maps">Get Started</a>
+  </div>
+</nav>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">For Plumbers</p>
+      <h1>Stop fighting for strangers.<br><span>Grow through trusted introductions.</span></h1>
+      <p class="lead">The best plumbing jobs come through referrals. Not apps, not ads, but people you know recommending you to people they know. ProxiPro connects you with the real estate agents, lenders, and insurance professionals who make those recommendations every day, and gives you a professional presence that makes it easy for them to vouch for you.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://app.proxipro.com/Maps">Build Your ProxiPro Profile</a>
+        <a class="button button-outline" href="/professionals">All Professional Features</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ind-section-alt">
+    <div class="container">
+      <p class="eyebrow">The problem</p>
+      <h2>Great plumbers shouldn't have to compete like strangers.</h2>
+      <div class="two-col">
+        <div class="pain-list">
+          <div class="pain-item">
+            <strong>Lead apps pit you against whoever bids the lowest</strong>
+            <p>Competing on price and speed with homeowners who don't know you isn't a growth strategy. It's a race to the bottom that rewards the wrong things.</p>
+          </div>
+          <div class="pain-item">
+            <strong>You don't have a professional presence that earns referrals</strong>
+            <p>The agents and lenders who work with homeowners every day want to recommend trusted tradespeople, but they need a reliable way to find and vouch for you.</p>
+          </div>
+          <div class="pain-item">
+            <strong>Your business tools are scattered across too many apps</strong>
+            <p>Estimates here. Invoices somewhere else. Team scheduling in a different app. Customer messages coming through your personal phone. It adds up.</p>
+          </div>
+          <div class="pain-item">
+            <strong>Home sales create immediate demand that nobody connects to you</strong>
+            <p>Pre-listing inspections, new owner fixes, and post-inspection repairs represent steady pipeline for plumbers who are part of the trusted advisor's network.</p>
+          </div>
+        </div>
+        <div class="value-stack">
+          <h3 style="color:var(--navy);margin-bottom:8px;">ProxiPro puts your work in front of people who already send referrals.</h3>
+          <div class="value-row"><div class="value-check">✓</div><div><strong>Get included in the networks trusted advisors share</strong><p>When agents, lenders, and insurance professionals add you to their ProxiPro network, homeowners find you through someone they already trust.</p></div></div>
+          <div class="value-row"><div class="value-check">✓</div><div><strong>Build a professional profile that earns recommendations</strong><p>Showcase your company, your team, your specialties, and your track record. Give referral partners something solid to stand behind when they recommend you.</p></div></div>
+          <div class="value-row"><div class="value-check">✓</div><div><strong>Run your business from one place</strong><p>Estimates, invoices, team management, customer messaging, forms, and payments are all organized in ProxiPro so you can focus on the work, not the admin.</p></div></div>
+          <div class="value-row"><div class="value-check">✓</div><div><strong>Build relationships that generate repeat and referral business</strong><p>A homeowner who finds you through a trusted advisor and has a great experience becomes a source of ongoing work and new referrals.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ind-section-dark">
+    <div class="container">
+      <p class="eyebrow">How ProxiPro works for plumbers</p>
+      <h2>Professional tools for a professional business.</h2>
+      <div class="feature-strip">
+        <div class="feat"><h3>Company Profile</h3><p>A professional, shareable presence that communicates your expertise, your service area, and the kind of work you do best.</p></div>
+        <div class="feat"><h3>Trusted Advisor Network Access</h3><p>Connect with the real estate agents, lenders, and insurance professionals in your market who recommend service providers to clients regularly.</p></div>
+        <div class="feat"><h3>Homeowner Discovery</h3><p>Homeowners browsing ProxiPro find local service providers through the networks of people they already trust, not through a paid ad you competed for.</p></div>
+        <div class="feat"><h3>Estimates &amp; Invoices</h3><p>Create professional estimates and invoices, send them digitally, and collect payment, all in the same place you manage your customer relationships.</p></div>
+        <div class="feat"><h3>Team &amp; Job Management</h3><p>Schedule your team, track jobs, and keep everyone organized without juggling five different apps.</p></div>
+        <div class="feat"><h3>Customer Communication</h3><p>Message homeowners, share job updates, collect approvals, and follow up through a professional system that keeps work and personal life separate.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <p class="eyebrow">Built for trade professionals who grow through reputation</p>
+      <h2 style="max-width:820px;margin-inline:auto;">Your best customers come through people who already trust you.</h2>
+      <p class="lead" style="max-width:640px;margin:24px auto 0;">Build your ProxiPro profile, connect with the trusted advisors in your market, and start growing through the relationships that last.</p>
+      <div class="hero-actions" style="justify-content:center;margin-top:32px;">
+        <a class="button button-primary" href="https://app.proxipro.com/Maps">Get Started with ProxiPro</a>
+        <a class="button button-ghost" href="/professionals">All Professional Features</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <svg class="footer-logo-svg" viewBox="0 0 980 219.1" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ProxiPro" overflow="visible"><path fill="#1e4e8d" d="M31.9,97.1c0,0,0-.1,0-.2l-.5-.9h0c-3.6-7-5.6-14.9-5.6-23.2,0-28,22.8-50.8,50.8-50.8s50.8,22.8,50.8,50.8-13.8,38.4-31.3,46.4l8.1,14.1c24-14,39-34.2,39-60.5S113.2,6.3,76.5,6.3,10,36.2,10,72.9s2.4,20.1,6.6,28.9c0,.1.5.9,1.1,2.1.1.3.3.5.4.8,1.8,3.4,4.5,8.7,4.7,8.9l55.3,96.2,5.5-10.3c1.8-3.3,1.7-7.3-.2-10.5"/><path fill="#1e4e8d" d="M81.1,92.9l7.6,13.4c14.1-4.9,23.9-18.2,23.9-34s-16.2-36.1-36.1-36.1-36.1,16.2-36.1,36.1,1.7,12.3,4.6,17.5h0s5.3,9.3,5.3,9.3l44.8,79.1,5.5-10.3c1.8-3.3,1.7-7.3-.2-10.5l-33.5-59-8.5-15.1s-.5-1-.5-1h0s0,0,0,0c-.2-.4-.5-.9-.7-1.3-1.2-2.6-1.8-5.5-1.8-8.6,0-11.6,9.5-21.1,21.1-21.1s21.1,9.5,21.1,21.1-6.8,18.7-16.5,20.6Z"/><text font-size="144.7" transform="translate(146.7 119.3)"><tspan fill="#3a699c" font-family="Montserrat,Arial,sans-serif" font-weight="500" x="0" y="0">PROXI</tspan><tspan fill="#1e4e8d" font-family="Montserrat,Arial,sans-serif" font-weight="700" x="473.5" y="0">PRO</tspan></text></svg>
+    <ul class="footer-links"><li><a href="/">Home</a></li><li><a href="/professionals">Professionals</a></li><li><a href="/homeowners">Homeowners</a></li><li><a href="/about">About</a></li><li><a href="/support">Support</a></li></ul>
+    <small>© 2026 ProxiPro. Built on relationships. Powered by trust.</small>
+  </div>
+</footer>
+<script>function toggleNav(){document.getElementById('navMobile').classList.toggle('open');}</script>
+</body>
+</html>
