@@ -486,7 +486,12 @@ p { margin: 0; }
   background: linear-gradient(135deg, var(--orange) 0%, #d97412 100%);
 }
 
-.fork-card .eyebrow { color: rgba(255,255,255,.65); }
+.fork-card .eyebrow {
+  color: rgba(255,255,255,.72);
+  font-size: clamp(1.2rem, 1.5vw, 1.45rem);
+  letter-spacing: .1em;
+  margin-bottom: 18px;
+}
 
 .fork-card h3 {
   font-size: clamp(1.65rem, 2.5vw, 2.2rem);
