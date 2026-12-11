@@ -508,6 +508,7 @@ p { margin: 0; }
 .fork-card .fork-cta {
   display: inline-flex;
   align-items: center;
+  align-self: flex-start;
   gap: 8px;
   margin-top: 32px;
   font-weight: 800;
@@ -517,7 +518,7 @@ p { margin: 0; }
   border: 1px solid rgba(255,255,255,.25);
   padding: 12px 22px;
   border-radius: 999px;
-  transition: background 0.15s;
+  transition: background .15s ease, transform .15s ease;
 }
 
 .fork-card .fork-cta:hover {
